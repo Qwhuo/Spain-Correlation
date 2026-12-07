@@ -1,0 +1,42 @@
+figure.facecolor: F5EFDF
+axes.facecolor: F5EFDF
+axes.edgecolor: 788D65
+axes.labelcolor: 55533D
+axes.labelsize: 13
+axes.axisbelow: True
+
+font.family: serif
+font.size: 12
+text.color: 55533D
+xtick.color: 55533D
+ytick.color: 55533D
+axes.titlesize: 20
+axes.titlecolor: 354B40
+axes.titlelocation: left
+axes.titlepad: 15
+
+lines.linewidth: 2.5
+lines.markersize: 8
+
+axes.spines.top: False
+axes.spines.right: False
+axes.spines.left: False
+axes.spines.bottom: True
+
+axes.grid: True
+grid.color: D5CDB8
+grid.linestyle: "--"
+grid.alpha: 0.6
+
+figure.figsize: 8, 5
+figure.dpi: 150
+figure.autolayout: True
+
+axes.prop_cycle: cycler('color', ['788D65', 'B76445', '849BAA', 'D6AE65', '8C718F'])
+
+legend.frameon: False
+legend.fontsize: 10
+
+savefig.dpi: 200
+savefig.bbox: tight
+

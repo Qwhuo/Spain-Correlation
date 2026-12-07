@@ -1,0 +1,88 @@
+:root {
+    --paper: #F5EFDF;
+    --olive: #788D65;
+    --forest: #354B40;
+    --sage: #D4D9BF;
+    --terracotta: #B76445;
+    --gold: #C5AB75;
+}
+
+.stApp {
+    background-color: var(--paper);
+}
+
+[data-testid="stHeader"] {
+    background-color: transparent;
+}
+
+.block-container {
+    max-width: 1000px;
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, serif;
+    color: var(--forest);
+    font-weight: 500;
+}
+
+h1 {
+    font-size: 2.8rem;
+    letter-spacing: -0.035em;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 0.6em;
+}
+h2 {
+    font-size: 1.9rem;
+}
+p {
+    line-height: 1.65;
+}
+.stButton button,
+.stFormSubmitButton button {
+    background-color: var(--olive);
+    color: #FFFFFF;
+    border: 1px solid var(--olive);
+    border-radius: 6px;
+    padding: 0.5rem 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.stButton button:hover,
+.stFormSubmitButton button:hover {
+    background-color: var(--forest);
+    border-color: var(--forest);
+    color: white;
+
+    box-shadow: 0 4px 12px #354B4020;
+}
+[data-testid="stSidebar"] {
+    border-right: 1px solid #788D6540;
+}
+.katex-display {
+    padding: 0.8rem;
+    background: #E5E8D550;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--gold),
+        transparent
+    );
+}
+[data-testid="stImage"] img {
+    border-radius: 8px;
+    border: var(--sage) solid 2px;
+}
+[data-testid="stMain"] {
+    position: relative;
+    z-index: 2;
+    background-color: transparent;
+}

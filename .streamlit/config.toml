@@ -1,0 +1,31 @@
+[theme]
+base = "light"
+
+primaryColor = "#788D65"
+backgroundColor = "#F5EFDF"
+secondaryBackgroundColor = "#E5E8D5"
+textColor = "#354B40"
+
+font = "Pangolin:https://fonts.googleapis.com/css2?family=Pangolin&display=swap"
+headingFont = "Pangolin"
+codeFont = "monospace"
+
+linkColor = "#B76445"
+borderColor = "#B6BEA4"
+
+baseRadius = "0.5rem"
+buttonRadius = "0.4rem"
+
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#E5E8D5"
+secondaryBackgroundColor = "#F5EFDF"
+textColor = "#354B40"
+primaryColor = "#788D65"
+
+[server]
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
